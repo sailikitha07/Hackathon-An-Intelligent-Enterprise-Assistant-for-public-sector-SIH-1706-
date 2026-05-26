@@ -4,12 +4,16 @@
 ### Register number : 212224230046
 ## Screenshots :
 ### login page:
+<img width="1899" height="1028" alt="login page" src="https://github.com/user-attachments/assets/0d14898e-4c33-438b-9660-6c678f5b1aee" />
 
 ### Chat interface :
+<img width="1912" height="1020" alt="chat interface" src="https://github.com/user-attachments/assets/f059e5a5-163c-448d-a2b3-1d5af8b8fab6" />
 
 ### document uploading :
+<img width="1910" height="1025" alt="doc" src="https://github.com/user-attachments/assets/bb73c6c6-e5c1-44c0-a63f-e328b6130668" />
 
 ### document summary :
+<img width="1912" height="1009" alt="summary" src="https://github.com/user-attachments/assets/eebb84d7-edb6-4759-a6b4-a42a50bc9530" />
 
 
 ## Problem Statement :
